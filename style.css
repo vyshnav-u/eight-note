@@ -1,0 +1,17 @@
+* {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+@font-face {
+    font-family: Mak;
+    src: url(./fonts/JaneAust.ttf);
+}
+
+@font-face {
+    font-family: vogue;
+    scr: url(./fonts/Vogue.ttf);
+}
+html{
+    scroll-behavior: smooth;
+
+}
